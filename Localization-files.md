@@ -1,9 +1,9 @@
 To contribute to the localization of Twinkle Tray, there are two options:
 
-## 1. Weblate
+## Option 1: Weblate
 Sign up and contribute to the Twinkle Tray Weblate project [here](https://hosted.weblate.org/projects/twinkle-tray/twinkle-tray/).
 
-## 2. Edit localization files
+## Option 2: Edit localization files
 1. Modify (or create) the appropriate JSON file in [src/localization](https://github.com/xanderfrangos/twinkle-tray/tree/master/src/localization) for your language code (ex. Spanish is ["es"](https://github.com/xanderfrangos/twinkle-tray/blob/master/src/localization/es.json), Russian is ["ru"](https://github.com/xanderfrangos/twinkle-tray/blob/master/src/localization/ru.json). A full list can be found [here](https://www.w3schools.com/tags/ref_language_codes.asp).)
 2. Copy the contents of [default.json](https://github.com/xanderfrangos/twinkle-tray/blob/master/src/localization/default.json) to the language file.
 3. Translate all string values.
