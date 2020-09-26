@@ -1,7 +1,7 @@
 If you're having trouble with Twinkle Tray detecting your displays, try restarting Twinkle Tray and your PC. If that doesn't solve the problem, please review the following documentation.
 
 ## Confirming that your monitors are being detected
-An important first step is confirming that Twinkle Tray can see your monitor at all. The "Monitor Settings" menu includes a list of all detected displays as of v1.12.0. Twinkle Tray supports communicating with displays over DDC/CI and WMI. If neither of these protocols are detected, it will be reflected in this list. If your monitor is not listed here at all, this likely means that Windows cannot see it either. There is probably software presenting/controlling your monitor is a non-standard way (ex. NVIDIA Surround or AMD Eyefinity, wireless connection over Miracast).
+An important first step is confirming that Twinkle Tray can see your monitor at all. The "Monitor Settings" menu includes a list of all detected displays as of v1.12.0. Twinkle Tray supports communicating with displays over DDC/CI (external monitors) and WMI (internal laptop displays). If neither of these protocols are detected, it will be reflected in this list. If your monitor is not listed here at all, this likely means that Windows cannot see it either. There is probably software presenting/controlling your monitor is a non-standard way (ex. NVIDIA Surround or AMD Eyefinity, wireless connection over Miracast).
 
 ![Monitor Settings screenshot](https://raw.githubusercontent.com/xanderfrangos/twinkle-tray/gh-pages/assets/img/faqs-all-displays.jpg)
 
