@@ -8,9 +8,10 @@ An important first step is confirming that Twinkle Tray can see your monitor at 
 ## Common reasons for monitors not being supported or detected
 
 1. **DDC/CI disabled on monitor** - If your monitor supports DDC/CI, it may need to be turned on. You can typically find this using the On-Screen Display using your monitor's controls. [Example](https://raw.githubusercontent.com/xanderfrangos/twinkle-tray/gh-pages/assets/img/faqs-ddc-ci-menu.jpg)
-2. **Out of date drivers** - Check with your device manufacturer's website for the latest graphics drivers. Outdated/corrupted graphics drivers can cause DDC/CI communication to stop functioning. Old AMD drivers have [known DDC/CI isues](https://community.amd.com/thread/244528). Similarly, if you're using a USB or Thunderbolt hub, check if there are updated available for the hub.
+2. **Graphics drivers issues** - Check with your device manufacturer's website for the latest graphics drivers. Outdated/corrupted graphics drivers can cause DDC/CI communication to stop functioning. Old AMD drivers have [known DDC/CI isues](https://community.amd.com/thread/244528). Similarly, if you're using a USB or Thunderbolt hub, check if there are updates available for the hub.
 3. **Surround/Eyefinity functionality** - NVIDIA Surround and AMD Eyefinity are not compatible with DDC/CI. This software combines monitors into one virtual display, stripping away the ability for Windows to communicate directly with the displays.
 4. **Not being physically connected** - Connecting to your display wirelessly (ex. Miracast) is not supported by Twinkle Tray. Wired HDMI, DisplayPort, and DVI connections are supported.
-5. **No DDC/CI support** - Finally, your monitor may not support DDC/CI. Please refer to the user manual and specifications for if it's supported. For example, most consumer televisions do not support DDC/CI.
+5. **Incompatable hardware** - Some hub and converters may strip DDC/CI functionality. If possible, test these monitors without the hubs and/or converters to see if they're causing the issue.
+6. **No DDC/CI support** - Finally, your monitor may not support DDC/CI. Please refer to the user manual and specifications for if it's supported. For example, most consumer televisions do not support DDC/CI.
 
-If you're still having issues, I recommend trying Twinkle Tray on another PC or checking if other software can detect the displays (ex. Monitorian).
+If you're still having issues, try Twinkle Tray on another PC or check if other software (ex. ClickMonitorDDC, Monitorian) can detect the displays.
