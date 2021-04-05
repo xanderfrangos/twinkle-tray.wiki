@@ -15,4 +15,4 @@ If you're having trouble with Twinkle Tray detecting your displays, try restarti
 6. **Incompatable hardware** - Some hub and converters may strip DDC/CI functionality. If possible, test these monitors without the hubs and/or converters to see if they're causing the issue.
 7. **No DDC/CI support** - Finally, your monitor may not support DDC/CI. Please refer to the user manual and specifications for if it's supported. For example, most consumer televisions do not support DDC/CI.
 
-_If you're still having issues, check if other software (ex. ClickMonitorDDC, Monitorian) can change the brightness on your displays._
+_If you're still having issues, check if other software (ex. ClickMonitorDDC, Monitorian) can change the brightness on your displays. Please let me know if it works with other software but not Twinkle Tray in the [Monitor Compatibility Issues discussions](https://github.com/xanderfrangos/twinkle-tray/discussions/categories/monitor-compatibility-issues)._
