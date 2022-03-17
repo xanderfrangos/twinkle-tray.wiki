@@ -1,5 +1,5 @@
-## Welcome to the Twinkle Tray wiki!
+## Download
 
-- For general app information, see the [README](https://github.com/xanderfrangos/twinkle-tray/blob/master/README.md).
-- For contributing to localization, see the [Localization files](https://github.com/xanderfrangos/twinkle-tray/wiki/Localization-files) page.
-- For troubleshooting issues with your monitors, see the [Display Detection & Support Issues](https://github.com/xanderfrangos/twinkle-tray/wiki/Display-Detection-&-Support-Issues) page.
+**Download the lastest version from [twinkletray.com](https://bit.ly/3CR9961) or the [Releases page](https://bit.ly/3CR9961).**
+
+<a href="https://www.microsoft.com/store/productId/9PLJWWSV01LK" target="_blank"><img width="156" src="https://crushee.app/assets/img/ms-store.svg" alt="Get Twinkle Tray brightness slider from the Microsoft Store"></a>
