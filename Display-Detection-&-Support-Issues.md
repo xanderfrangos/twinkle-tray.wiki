@@ -1,5 +1,12 @@
 If you're having trouble with Twinkle Tray detecting your displays, try restarting Twinkle Tray and your PC. If that doesn't solve the problem, please review the following documentation.
 
+## Disabling monitor detection features *(available in v1.14.0+)*
+If Twinkle Tray is unresponsive when clicking on the tray icon or not detecting your displays, you can try disabling certain monitor detection features. At least one of the following features is required to get detailed information about your displays. Either WMIC or WMI-Bridge is required to access laptop displays.
+
+- **WMIC:** Reads the brightness for laptops and All-In-One desktops using the WMIC application in Windows. Additionally, this provides supplemental information about attached displays. This feature has been removed from Windows 11, but is available in Windows 11 22H2 as an [optional feature](https://www.elevenforum.com/t/add-or-remove-wmic-command-feature-in-windows-11.5119/). 
+- **WMI-Bridge:** Reads and set the brightness for laptops and All-In-One desktops using the WMI feature in Windows. Additionally, this provides supplemental information about attached displays. If this is disabled, monitor names may become unavailable, and the laptop/AIO display may not be listed if WMIC is disabled or not available on your PC.
+- **Win32-DisplayConfig:** Reads general monitor information about attached displays. If this is disabled, monitor names may become unavailable and Twinkle Tray may not be able to correctly report when displays are connected but disabled.
+
 ## Confirm that your monitors are being detected
  The "Monitor Settings" menu includes a list of all detected displays. Twinkle Tray supports communicating with displays over DDC/CI (external monitors) and WMI (internal laptop displays). If neither of these protocols are detected, it will be reflected in this list. If your monitor is not listed here at all, this likely means that Windows cannot see it either.
 
