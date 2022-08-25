@@ -2,7 +2,7 @@ Twinkle Tray's settings file includes a handful of parameters that are not expos
 
 The settings file can be found in the following locations, depending on the version of Twinkle Tray you're using:
 
-**Windows Store**
+**Microsoft Store**
 ```
 %LocalAppData%\Packages\38002AlexanderFrangos.TwinkleTray_m7qx9dzpwqaze\LocalCache\Roaming\twinkle-tray-appx\settings.json
 ```
