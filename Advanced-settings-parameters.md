@@ -15,7 +15,7 @@ The settings file can be found in the following locations, depending on the vers
 # userDDCBrightnessVCPs *(v1.14.4+)*
 If your DDC/CI-enabled monitor is controlled by a VCP code other than the default `0x10`, you can override it here. You can also use this to remap the default brightness slider to something else (ex. Contrast). If your monitor uses a non-standard VCP code, please open an issue with this information so the monitor can be added to the exceptions list in Twinkle Tray.
 
-This parameter accepts an object. The keys should be the "Internal Name" of the display you wish to override, and the value is the replacement VCP code (as a decimal integer or hexadecimal string).
+This parameter accepts an object. The keys should be the "_Internal Name_" of the display you wish to override, and the value is the replacement VCP code (as a decimal integer or hexadecimal string).
 
 This feature does not work for WMI displays.
 
@@ -30,10 +30,10 @@ This feature does not work for WMI displays.
 
 If Twinkle Tray does not detect the correct position of your taskbar (usually due to using a 3rd party taskbar application), you can override it here. This parameter expects a string. The following values are supported:
 
-- "TOP"
-- "BOTTOM"
-- "LEFT"
-- "RIGHT"
+- `"TOP"`
+- `"BOTTOM"`
+- `"LEFT"`
+- `"RIGHT"`
 
 **Example:**
 ```json
@@ -42,7 +42,7 @@ If Twinkle Tray does not detect the correct position of your taskbar (usually du
 
 # overrideTaskbarGap *(v1.14.4+)*
 
-If Twinkle Tray does not detect the correct height of your taskbar (usually due to using a 3rd party taskbar application), you can override it here. This parameter expects an integer. 0 would place the flyout at the edge of the screen.
+If Twinkle Tray does not detect the correct height of your taskbar (usually due to using a 3rd party taskbar application), you can override it here. This parameter expects an integer. `0` would place the flyout at the edge of the screen.
 
 **Example:**
 ```json
