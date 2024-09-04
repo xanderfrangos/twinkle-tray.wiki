@@ -35,4 +35,4 @@ Using DDC/CI to turn off your monitor is supported in Twinkle Tray. However, Twi
 
 
 ## Can't turn on monitor from Twinkle Tray
-Twinkle Tray can send the "power state" DDC/CI signal values of "4" or "5". "5" will turn off your display as if you hit the physical power button. The only value meant to be turned back on from without manually hitting the power button is "4". However, "4" is more likely to cause problems. Use either of these values at your own risk.
+Twinkle Tray can send the "power state" DDC/CI signal values of "4" or "5". "5" will turn off your display as if you hit the physical power button. The only value meant to be turned back on from without manually hitting the power button is "4". However, "4" is more likely to cause problems. And even if you use "4", your monitor may still need the power button pressed to wake up. Use either of these values at your own risk.
